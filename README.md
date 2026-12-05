@@ -280,6 +280,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
   * [Tuva](https://github.com/tuva-health/tuva-core) - Open source data model, data marts and data quality tests for claims and clinical data.
 
 ### Datasets
+  * [US ED Medication Cash Prices Dataset](https://edmedprices.com/data) - Daily CC BY 4.0 cash-pay price dataset (CSV, JSON, OpenAPI 3.1 API, and MCP server; Zenodo DOI `10.5281/zenodo.24855189`) tracking 230+ FDA-approved ED medication offers across 28 US telehealth clinics and pharmacies.
   * [GLP-1 Price Index (GLP1Prices.co)](https://github.com/founden-bot/glp1-price-index) - Open CC BY 4.0 monthly dataset and keyless JSON/MCP API of US cash prices for tirzepatide and semaglutide across 500+ providers plus 2027 US payer coverage decisions.
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) - Curated list of medical data for machine learning.
 
