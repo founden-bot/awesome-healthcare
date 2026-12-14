@@ -282,6 +282,8 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 ### Datasets
   * [GLP-1 Price Index (GLP1Prices.co)](https://github.com/founden-bot/glp1-price-index) - Open CC BY 4.0 monthly dataset and keyless JSON/MCP API of US cash prices for tirzepatide and semaglutide across 500+ providers plus 2027 US payer coverage decisions.
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) - Curated list of medical data for machine learning.
+* [Humanome Open Anatomy Study Packs (CC BY-SA 4.0)](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027) - 57 open-licensed structured human anatomy, physiology, histology, and clinical exam datasets (CSV, JSON, Anki TSV) with companion interactive 3D lab practicals at [humanome.co](https://humanome.co/study-packs).
+
 
 ### Design
   * [Determinants of Health](https://github.com/goinvo/HealthDeterminants) - Determinants of Health Visualization.
