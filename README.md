@@ -281,6 +281,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 
 ### Datasets
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) - Curated list of medical data for machine learning.
+  * [US IVF Clinic Quote & 2027 Fertility Coverage Benchmarks](https://github.com/founden-bot/us-ivf-clinic-quote-benchmarks) - CC BY 4.0 open CSV datasets covering 139 US IVF clinic price lists, 50-state 2027 insurance mandates, 141 US employers' fertility benefits, embryo-shipping couriers, and 18 fertility lenders (with zero-auth MCP server and interactive planner at IVFcost.co).
 
 ### Design
   * [Determinants of Health](https://github.com/goinvo/HealthDeterminants) - Determinants of Health Visualization.
