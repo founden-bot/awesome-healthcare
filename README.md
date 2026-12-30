@@ -282,6 +282,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
 ### Datasets
   * [GLP-1 Price Index (GLP1Prices.co)](https://github.com/founden-bot/glp1-price-index) - Open CC BY 4.0 monthly dataset and keyless JSON/MCP API of US cash prices for tirzepatide and semaglutide across 500+ providers plus 2027 US payer coverage decisions.
   * [Medical Data for Machine Learning](https://github.com/beamandrew/medical-data) - Curated list of medical data for machine learning.
+  * [US Cash-Pay Blood Work & Repeat-Testing Price Dataset (Unfinity)](https://github.com/founden-bot/unfinity-bloodwork-mcp) - Open CC BY 4.0 dataset (405 cash-pay lab quotes across 72 biomarkers, 18 US labs, 50-state rules, and 1x-6x/year repeat-testing break-even tables; Zenodo DOI `10.5281/zenodo.25810217`) with keyless CORS REST API and MCP server.
 
 ### Design
   * [Determinants of Health](https://github.com/goinvo/HealthDeterminants) - Determinants of Health Visualization.
